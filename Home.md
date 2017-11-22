@@ -1,1 +1,6 @@
-Welcome to the Architekt wiki!
+* [MVP List](https://github.com/m3ghdad/Architekt/wiki/MVP-List)
+* [Database Schema](https://github.com/m3ghdad/Architekt/wiki/Database-Schema)
+* [Routes](https://github.com/m3ghdad/Architekt/wiki/Routes)
+* [Sample State](https://github.com/m3ghdad/Architekt/wiki/Sample-State)
+* [Component Hierarchy](https://github.com/m3ghdad/Architekt/wiki/Component-Hierarchy)
+* [Wireframes](https://github.com/m3ghdad/Architekt/wiki/Wireframes)
