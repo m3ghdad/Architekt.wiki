@@ -10,7 +10,7 @@
 | Column Name | Data Type | Details |
 | :---         |     :---:      |          ---: |
 | id   | integer    | not null, primary key    |
-| user_id   | integer     | not null, foreign key, indexed    |
+| author_id   | integer     | not null, foreign key, indexed    |
 | title   | string     | not null    |
 | body     | string       | not null      |
 
